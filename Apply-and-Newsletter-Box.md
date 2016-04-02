@@ -1,6 +1,7 @@
 Here you find the HTML markup for the application and newsletter box.
 
-Newsletter-Box:
+**Newsletter-Box**  
+We show this markup when the applications are closed or we no workshop takes place.
 
 ```html
 <div class="row attention-box gray-border">
@@ -16,7 +17,8 @@ Newsletter-Box:
 </div>
 ```
 
-Application box:
+**Application box**  
+This markup is shown when the applications are open.
 
 ```html
 <div class="row apply-box">
